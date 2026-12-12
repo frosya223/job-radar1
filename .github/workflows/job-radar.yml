@@ -2,7 +2,7 @@ name: Job Radar1 Daily
 
 on:
   schedule:
-    - cron: "45 17 * * *"
+    - cron: "23 8 * * *"
       timezone: "Europe/Moscow"
 
   # Возможность запускать вручную
